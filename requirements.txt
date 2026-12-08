@@ -1,0 +1,3 @@
+# 核心零依赖（标准库 + SQLite）
+# 语义检索可选：装了才启用，否则自动降级 TF-IDF
+# sentence-transformers>=2.2.0

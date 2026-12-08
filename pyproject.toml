@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quiesa-memory"
+version = "0.1.0"
+description = "给任何 OpenAI 兼容模型装上跨会话长期记忆的记忆插件"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+authors = [{name = "Quiesa"}]
+keywords = ["memory", "llm", "openai", "rag", "agent"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+]
+
+[project.optional-dependencies]
+semantic = ["sentence-transformers>=2.2.0"]
+
+[project.scripts]
+quiesa-memory = "quiesa_memory.server:main"
+
+[tool.setuptools.packages.find]
+include = ["quiesa_memory*"]

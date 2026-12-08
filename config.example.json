@@ -1,0 +1,15 @@
+{
+  "host": "0.0.0.0",
+  "port": 8090,
+  "db": "data/memory.db",
+  "upstream": {
+    "url": "http://127.0.0.1:11434/v1",
+    "api_key": "",
+    "model": "Quiesa-Q4_K_M.gguf",
+    "timeout": 120
+  },
+  "embedding_model": "paraphrase-multilingual-MiniLM-L12-v2",
+  "prefer_semantic": true,
+  "memory_budget_chars": 1200,
+  "verbose": true
+}
